@@ -68,3 +68,5 @@
             document.getElementById("display").value = "Error";
           }
         }
+
+        //eval is an inbuild javascript function..
